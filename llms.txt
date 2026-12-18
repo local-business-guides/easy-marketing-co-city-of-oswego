@@ -10,7 +10,6 @@
 
 ## Services
 - Marketing agency
-- Service establishment
 
 ## Guides
 - [Marketing agency City of Oswego for Local Businesses](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/marketing-agency-city-of-oswego/): Marketing agency City of Oswego support can connect local visibility with faster lead follow-up. See what your business needs and call Easy Marketing Co.
