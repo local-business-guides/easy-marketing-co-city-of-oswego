@@ -12,8 +12,8 @@
 - Marketing agency
 
 ## Guides
-- [Non-Profits in City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/non-profits-city-of-oswego/): If you're searching for non-profits in City of Oswego, start with the IRS tax-exempt organization search and New York State charity registration records, then
 - [Non-Profits Binghamton](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/non-profits-binghamton/): If you're searching for non-profits in Binghamton, you may be looking for an organization to support, or for marketing help for a nonprofit you work with.
+- [Non-Profits in City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/non-profits-city-of-oswego/): If you're searching for non-profits in City of Oswego, start with the IRS tax-exempt organization search and New York State charity registration records, then
 - [White Collar Business](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/white-collar-business/): If you're asking what a white collar business is, it generally provides professional, administrative, or knowledge-based services rather than relying mainly o
 - [Best Non Profits Binghamton](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/best-non-profits-binghamton/): If you are asking “best non profits binghamton,” the best choice depends on the work you want to support, such as food access, health, housing, youth programs
 - [Non Profits Binghamton in City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/city-of-oswego-non-profits-binghamton/): If you are asking about non profits in Binghamton from the City of Oswego, the first thing to know is that they are separate communities, so a nonprofit servi
