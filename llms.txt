@@ -12,7 +12,6 @@
 - Marketing agency
 
 ## Guides
-- [Nonprofit Digital Marketing City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/nonprofit-digital-marketing-city-of-oswego/): Nonprofit Digital Marketing City of Oswego can organize outreach and follow-up. Talk with Easy Marketing Co about a practical next step today.
 - [Non-Profits in City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/non-profits-city-of-oswego/): If you're searching for non-profits in City of Oswego, start with the IRS tax-exempt organization search and New York State charity registration records, then
 - [White Collar Business](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/white-collar-business/): If you're asking what a white collar business is, it generally provides professional, administrative, or knowledge-based services rather than relying mainly o
 - [Non-Profits Binghamton](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/non-profits-binghamton/): If you're searching for non-profits in Binghamton, you may be looking for an organization to support, or for marketing help for a nonprofit you work with.
@@ -27,6 +26,7 @@
 - [Nonprofit Website Redesign Agency in City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/nonprofit-website-redesign-agency-in-city-of-oswego/): If you are asking, “nonprofit website redesign agency in city of oswego,” start by looking for a provider who can understand your mission, make key tasks easy
 - [Email Marketing Agency for Nonprofits in City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/email-marketing-agency-for-nonprofits-in-city-of-oswego/): If you are asking, "email marketing agency for nonprofits in city of oswego," start by looking for a provider that can work with your nonprofit's goals
 - [Can I Hire Media Buying in City of Oswego?](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/can-i-hire-media-buying-in-city-of-oswego/): If you are asking, "can i hire media buying in city of oswego?" You can contact Easy Marketing Co, which serves City of Oswego and offers marketing agency
+- [Nonprofit Digital Marketing City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/nonprofit-digital-marketing-city-of-oswego/): Nonprofit Digital Marketing City of Oswego can organize outreach and follow-up. Talk with Easy Marketing Co about a practical next step today.
 - [Marketing agency City of Oswego for Local Businesses](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/marketing-agency-city-of-oswego/): Marketing agency City of Oswego support can connect local visibility with faster lead follow-up. See what your business needs and call Easy Marketing Co.
 - [Nonprofit Marketing City of Oswego: A Practical Guide](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/nonprofit-marketing-city-of-oswego/): Nonprofit Marketing City of Oswego can improve online visibility and inquiry follow-up. Talk with Easy Marketing Co about a clear next step today.
 - [Nonprofit Marketing Agency City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/nonprofit-marketing-agency-city-of-oswego/): A Nonprofit Marketing Agency City of Oswego can connect outreach with follow-up systems. Talk with Easy Marketing Co about your next steps today.
@@ -34,6 +34,7 @@
 - [Nonprofit Content Marketing City of Oswego](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/nonprofit-content-marketing-city-of-oswego/): Nonprofit Content Marketing City of Oswego can make outreach more useful and consistent. Contact Easy Marketing Co to plan your next step today.
 
 ## Newsroom
+- [Oswego Nonprofits Have a New Local Guide to Keep on Hand from Easy Marketing Co](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/news/2026-12-30-oswego-nonprofits-have-a-new-local-guide-to-keep/): Easy Marketing Co has published a guide about non-profits in the City of Oswego, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-30)
 - [Oswego Businesses Get a New Guide to Marketing Support from Easy Marketing Co](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/news/2026-12-09-oswego-businesses-get-a-new-guide-to-marketing/): Easy Marketing Co has released a City of Oswego marketing guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-09)
 - [Binghamton and Oswego Nonprofits Have New Information to Review](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/news/2026-12-09-binghamton-and-oswego-nonprofits-have-new/): Easy Marketing Co has shared new information about nonprofits in Binghamton and the City of Oswego, with video, podcast and audio formats. (2026-12-09)
 - [Oswego Nonprofits Can Explore Easy Marketing Co’s New Guide in Three Formats](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/news/2026-12-09-oswego-nonprofits-can-explore-easy-marketing-co-s/): Easy Marketing Co published a guide on nonprofit digital marketing in Oswego, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-12-09)
@@ -51,4 +52,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/easy-marketing-co-city-of-oswego/news/rss.xml)
-- [Main resource site](https://easy-marketing-co-oswego-ny.localwebsites.chatgpt.site)
+- [Main resource site](https://easy-marketing-oswego.localwebsites.chatgpt.site)
